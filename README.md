@@ -494,6 +494,10 @@ index views of a matrix field, nested entries inside rich text, asset folders,
 the image editor, and logging in on the site itself. Tags have no screen of
 their own in the control panel: they are added and removed in a tags field.
 
+## Sponsor
+
+Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
 ## License
 
 MIT
