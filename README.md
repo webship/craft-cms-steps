@@ -2,6 +2,10 @@
 
 # craft-cms-steps
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship-js/craft-cms-steps) · [GitHub](https://github.com/webship/craft-cms-steps) · [Issues](https://github.com/webship/craft-cms-steps/issues) · [Releases](https://github.com/webship/craft-cms-steps/releases) · [Docs](https://webship.co/docs/webship-js/2.0.x/craft-cms-step-definitions) · [Webship-js](https://webship.co/docs/webship-js/2.0.x)
+<!-- links:end -->
+
 Cucumber step definitions for testing Craft CMS sites with
 [webship-js](https://webship.co/docs/webship-js/2.0.x), a BDD browser automation
 harness built on Playwright and Cucumber-js.
@@ -150,8 +154,12 @@ Not tested: everything of the paid editions (further accounts, user groups, perm
 ## Install
 
 ```bash
-npm install --save-dev @webship-js/craft-cms-steps
+npm install --save-dev webship-js @webship-js/craft-cms-steps
 ```
+
+Then add its steps to `cucumber.js`, after those of webship-js, as in [From nothing to a green run](#from-nothing-to-a-green-run).
+
+In the [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x) (container-based, DDEV by default), the [`@webship.co/workspace-craft-cms`](https://webship.co/docs/webship-workspace/1.0.x/plugins/craft-cms) plugin builds a site and wires this pack into its tests: see [its Install section](https://github.com/webship/workspace-craft-cms#install).
 
 ## Quick start
 
@@ -236,6 +244,16 @@ project's own Twig, so this pack adds only what the system decides.
   `I should see the notification "Entry saved."` reads it even a moment later.
 - **Failures say what was found.** `The index does not show "Launch dya". It
   shows: Launch day, Writing good scenarios, ...` with a hint on where to look.
+
+## Users and roles
+
+The accounts this suite signs in as, each with a real role of Craft CMS (the build makes them with its own tools).
+
+| User | Role in Craft CMS | What they can do |
+| --- | --- | --- |
+| `admin` | admin (Solo edition: one account) | Everything |
+
+Roles as Craft CMS documents them: https://craftcms.com/docs/5.x/system/user-management.html
 
 ## Accounts
 
